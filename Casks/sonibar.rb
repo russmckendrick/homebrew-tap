@@ -1,6 +1,6 @@
 cask "sonibar" do
-  version "0.3.0"
-  sha256 "bbad4afdeb3e2ae588094ecb9af5c33f61a2849dcb758a1e10d094bb0b1c81e7"
+  version "0.4.0"
+  sha256 "89a463052b68ad2b7ab8c17f23459ecce2f432f76a37ac07bdbe2f6b76e726d0"
 
   url "https://github.com/russmckendrick/sonibar/releases/download/v#{version}/sonibar-macos-arm64.dmg"
   name "Sonibar"
