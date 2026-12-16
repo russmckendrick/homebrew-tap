@@ -1,25 +1,25 @@
 class Tokenuse < Formula
   desc "Local-only Rust TUI for AI coding tool token and cost usage"
   homepage "https://github.com/russmckendrick/tokenuse"
-  version "1.2.8"
+  version "1.3.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/russmckendrick/tokenuse/releases/download/v1.2.8/tokenuse-darwin-arm64"
-      sha256 "b832bbddc8cc4d1e83ca68a91077c9a50c2da1c53605bf7de1a51cc2a5c61040"
+      url "https://github.com/russmckendrick/tokenuse/releases/download/v1.3.0/tokenuse-darwin-arm64"
+      sha256 "7d698bac7f090f97c9aca09bcace35c6af31003b941d716d0ff4c0c8ee138290"
     else
-      url "https://github.com/russmckendrick/tokenuse/releases/download/v1.2.8/tokenuse-darwin-amd64"
-      sha256 "91f301dd04551c6fab3d5beb7e36482f7c9e7068b21e2fd34f16ecad7701dca1"
+      url "https://github.com/russmckendrick/tokenuse/releases/download/v1.3.0/tokenuse-darwin-amd64"
+      sha256 "92eb1167ad882045b3d0ae6be29085f56441e7a1582d803e0593f99aeb337a8f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/russmckendrick/tokenuse/releases/download/v1.2.8/tokenuse-linux-arm64"
-      sha256 "5ab94da1adef2765fbe4f778e1d32f552b665f954668850a3d8140f63d8653a5"
+      url "https://github.com/russmckendrick/tokenuse/releases/download/v1.3.0/tokenuse-linux-arm64"
+      sha256 "aae7ec3c481db1bf3fc171a40a7c26ea85eedcb1d81c18ff4eaf6b36306f62ba"
     else
-      url "https://github.com/russmckendrick/tokenuse/releases/download/v1.2.8/tokenuse-linux-amd64"
-      sha256 "c37301f7bedd58e8de99bcef523b7bc1695956ae98436eaa2433c8cd14fd4a03"
+      url "https://github.com/russmckendrick/tokenuse/releases/download/v1.3.0/tokenuse-linux-amd64"
+      sha256 "691cd216c539977204aca806c617f2b669072f91e7aeaca98f9e12b8f7080181"
     end
   end
 
