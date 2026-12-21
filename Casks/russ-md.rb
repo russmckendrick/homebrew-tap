@@ -7,13 +7,13 @@ cask "russ-md" do
   desc "Markdown notes kept as plain files in a folder of your choosing"
   homepage "https://github.com/russmckendrick/russ-md"
 
-  depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
-
   livecheck do
     url :url
     strategy :github_latest
   end
+
+  depends_on arch: :arm64
+  depends_on macos: :sequoia
 
   app "Russ.MD.app"
 
