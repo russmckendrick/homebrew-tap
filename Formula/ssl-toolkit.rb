@@ -1,25 +1,25 @@
 class SslToolkit < Formula
   desc "SSL certificate toolkit"
   homepage "https://github.com/russmckendrick/ssl-toolkit"
-  version "0.0.7"
+  version "1.0.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/russmckendrick/ssl-toolkit/releases/download/v0.0.7/ssl-toolkit-darwin-arm64"
-      sha256 "64516d33d8f993049f1f4261b9c9bbd44d84b1855d9da37c244cbca5a640ea97"
+      url "https://github.com/russmckendrick/ssl-toolkit/releases/download/v1.0.0/ssl-toolkit-darwin-arm64"
+      sha256 "76d97007dfaf209066b6ddd2c8c0c45404bcfd380fb7e8077c8fb3899b578028"
     else
-      url "https://github.com/russmckendrick/ssl-toolkit/releases/download/v0.0.7/ssl-toolkit-darwin-amd64"
-      sha256 "007fe51c2d9c58fbf5122e331103343fd543d4bffd2ceb403f6fbea1d9734950"
+      url "https://github.com/russmckendrick/ssl-toolkit/releases/download/v1.0.0/ssl-toolkit-darwin-amd64"
+      sha256 "8e49a74aa1b4385b8a94b46c12222380965ac471571b66bab8b2a30e3f4a4432"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/russmckendrick/ssl-toolkit/releases/download/v0.0.7/ssl-toolkit-linux-arm64"
-      sha256 "bee32ad2eb118b4bb0241a389d8ab10c66d9532aabbd443dfebcb593a00d844a"
+      url "https://github.com/russmckendrick/ssl-toolkit/releases/download/v1.0.0/ssl-toolkit-linux-arm64"
+      sha256 "1aeb1266813bde25cfe25f1f1a60cf3d0c2b111d75386e68132193d74fce73e3"
     else
-      url "https://github.com/russmckendrick/ssl-toolkit/releases/download/v0.0.7/ssl-toolkit-linux-amd64"
-      sha256 "dd1ce77f80d8e7e20cc883f10a150dcdc635822ea706ebb46f9e396b5e5098d6"
+      url "https://github.com/russmckendrick/ssl-toolkit/releases/download/v1.0.0/ssl-toolkit-linux-amd64"
+      sha256 "902fa06635ff3e927f3d19788c2f20e2bb9c79b487260b9bbcf4dd7e512b545f"
     end
   end
 
