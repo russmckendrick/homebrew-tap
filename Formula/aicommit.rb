@@ -1,15 +1,15 @@
 class Aicommit < Formula
   desc "AI-assisted Git commit messages"
   homepage "https://github.com/russmckendrick/aicommit"
-  version "0.1.2"
+  version "1.0.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/russmckendrick/aicommit/releases/download/v0.1.2/aic-darwin-arm64"
-      sha256 "43449ba2bd02ea1500d2e0eb44d632d25d7d5f62b5e8c3ee2fb8e09235e1b4fd"
+      url "https://github.com/russmckendrick/aicommit/releases/download/v1.0.0/aic-darwin-arm64"
+      sha256 "aa6cf156cedaedf4267f6efc78aec5ba5c90032972f831b28c62d95d271158bb"
     else
-      url "https://github.com/russmckendrick/aicommit/releases/download/v0.1.2/aic-darwin-amd64"
-      sha256 "98e9a8ec38790a433e0b246bcace8910dfe1fa04f71dcb7e70fa81ba5ae141e9"
+      url "https://github.com/russmckendrick/aicommit/releases/download/v1.0.0/aic-darwin-amd64"
+      sha256 "8a2df8a5dad793d41747c234b1571d1f16a209f51bc2bfcdf28d4531c9737780"
     end
   end
 
