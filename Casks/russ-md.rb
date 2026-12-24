@@ -1,6 +1,6 @@
 cask "russ-md" do
-  version "0.0.9"
-  sha256 "31481a6623cf6d4c6e7f0cf25203f0bf749657126dda155db4a8aa7ed11bd97c"
+  version "0.0.10"
+  sha256 "c610040313ba8f754ee9dc302114662eaef824bc86481e8aa6ca4903a174d318"
 
   url "https://github.com/russmckendrick/russ-md/releases/download/v#{version}/Russ.MD-#{version}-arm64.dmg"
   name "Russ.MD"
@@ -16,6 +16,11 @@ cask "russ-md" do
   depends_on macos: :sequoia
 
   app "Russ.MD.app"
+  # The app's own program is `russmd` inside the bundle, so the command is not.
+  binary "#{appdir}/Russ.MD.app/Contents/MacOS/russmd-cli", target: "russmd"
+  bash_completion "#{appdir}/Russ.MD.app/Contents/Resources/completions/russmd.bash"
+  fish_completion "#{appdir}/Russ.MD.app/Contents/Resources/completions/russmd.fish"
+  zsh_completion "#{appdir}/Russ.MD.app/Contents/Resources/completions/_russmd"
 
   # The app's own settings and cache. The notes folder is the user's and is
   # never touched.
