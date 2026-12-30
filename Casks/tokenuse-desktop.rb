@@ -1,6 +1,6 @@
 cask "tokenuse-desktop" do
-  version "1.6.0"
-  sha256 "d185693f2274cfa4b5304753a6d3b26fea1f52bea73302b1bfc2947e43cc7fbf"
+  version "1.6.1"
+  sha256 "ac6e643a6912316d0abd48863487997f834e1087163e8d0654f4362516d7cf24"
 
   url "https://github.com/russmckendrick/tokenuse/releases/download/v#{version}/tokenuse-desktop-macos-arm64.dmg"
   name "Token Use"
