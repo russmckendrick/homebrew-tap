@@ -1,6 +1,6 @@
 cask "russ-md" do
-  version "0.0.19"
-  sha256 "99f9c530ab36ed74994deb22422d039e97645307e94c09aa5e08f46ece25e912"
+  version "0.0.20"
+  sha256 "d7cf64f9ad78085b788046be3e207c3f2afb46f669ae0dd1f74daf2a32539eb2"
 
   url "https://github.com/russmckendrick/russ-md/releases/download/v#{version}/Russ.MD-#{version}-arm64.dmg"
   name "Russ.MD"
